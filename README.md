@@ -44,12 +44,9 @@
 
 ## Где заказать
 
-- [FL.ru](https://www.fl.ru)
-<!-- TODO: вставьте URL профиля на FL.ru -->
-- [Kwork](https://kwork.ru)
-<!-- TODO: вставьте URL профиля на Kwork -->
+- [FL.ru](https://www.fl.ru/users/antoxarogachev/portfolio/)
+- [Kwork](https://kwork.ru/user/antoxarogachev)
 - [Freelance.ru](https://freelance.ru)
-<!-- TODO: вставьте URL профиля на Freelance.ru -->
 - [FreelanceJob](https://www.freelancejob.ru/users/anton_rogachev/)
 - [FreeWorker](https://freeworker.su/users/Anton_Roga)
 - [Rubrain](https://rubrain.com)

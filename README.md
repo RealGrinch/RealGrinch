@@ -44,7 +44,9 @@
 
 ## How to hire
 
-- Email: [antoxa.rogachev@gmail.com](mailto:antoxa.rogachev@gmail.com) — direct orders require 50% prepayment.
+- Email: [antoxa.rogachev@gmail.com](mailto:antoxa.rogachev@gmail.com)
+- Telegram: [@The_RealGrinch](https://t.me/The_RealGrinch)
+- Direct orders by email or Telegram require 50% prepayment.
 - [LaborX](https://laborx.com) — escrow, crypto.
 - For clients in Russia:
   - [FL.ru](https://www.fl.ru/users/antoxarogachev/portfolio/)
@@ -102,7 +104,9 @@
 
 ## Где заказать
 
-- Email: [antoxa.rogachev@gmail.com](mailto:antoxa.rogachev@gmail.com) — для прямых заказов предоплата 50%.
+- Email: [antoxa.rogachev@gmail.com](mailto:antoxa.rogachev@gmail.com)
+- Telegram: [@The_RealGrinch](https://t.me/The_RealGrinch)
+- Для прямых заказов предоплата 50%.
 - [FL.ru](https://www.fl.ru/users/antoxarogachev/portfolio/)
 - [Kwork](https://kwork.ru/user/antoxarogachev)
 - [Freelance.ru](https://freelance.ru)

@@ -7,6 +7,7 @@
 - **Web scraping and data collection** — catalogs, price lists, page monitoring, export to Excel, CSV, or a database.
 - **Telegram and VK bots** — lead intake, auto-replies, notifications, and connections to spreadsheets and APIs.
 - **Excel and Google Sheets automation** — reports, data cleanup, scheduled sync.
+- **AI assistants / RAG** — customer-support assistants for Telegram and websites that answer questions from company documents.
 - **Python scripts and integrations** — APIs, data exchange between services, background jobs.
 - **Presentations and data visualisation** — a side service when the numbers need to be shown clearly.
 
@@ -29,6 +30,7 @@
 
 | Project | Description |
 | --- | --- |
+| [ai-support-assistant](https://github.com/TonyGrey13/ai-support-assistant) | Python AI customer-support assistant: answers from company documents (RAG over MD, TXT, PDF, and DOCX), cites sources, hands off to a manager; aiogram 3 Telegram bot and FastAPI endpoint for a website widget; GigaChat, YandexGPT, OpenAI-compatible, or local models; Docker and tests |
 | [catalog-scraper](https://github.com/TonyGrey13/catalog-scraper) | Async product catalog scraping with export to Excel, CSV, and SQLite |
 | [telegram-leads-bot](https://github.com/TonyGrey13/telegram-leads-bot) | Telegram bot on aiogram 3: lead forms, phone validation, admin notifications |
 | [sheets-automation](https://github.com/TonyGrey13/sheets-automation) | Excel automation: reports, data cleanup, scheduled sync |
@@ -67,6 +69,7 @@
 - **Веб-скрейпинг и сбор данных** — каталоги, прайсы, мониторинг страниц, выгрузка в Excel, CSV или базу.
 - **Боты для Telegram и VK** — приём заявок, автоответы, уведомления, связка с таблицами и API.
 - **Автоматизация Excel и Google Sheets** — отчёты, очистка данных, регулярная синхронизация.
+- **ИИ-ассистенты для бизнеса** — ассистенты поддержки в Telegram и на сайте, которые отвечают на вопросы по документам компании (RAG).
 - **Python-скрипты и интеграции** — API, обмен данными между сервисами, фоновые задачи.
 - **Презентации и визуализация данных** — дополнительная услуга, когда цифры нужно показать ясно.
 
@@ -89,6 +92,7 @@
 
 | Проект | Описание |
 | --- | --- |
+| [ai-support-assistant](https://github.com/TonyGrey13/ai-support-assistant) | ИИ-ассистент поддержки: отвечает клиентам по документам компании (RAG), Telegram-бот и виджет для сайта, GigaChat / YandexGPT / OpenAI / локальные модели |
 | [catalog-scraper](https://github.com/TonyGrey13/catalog-scraper) | Асинхронный сбор товарных каталогов с выгрузкой в Excel, CSV и SQLite |
 | [telegram-leads-bot](https://github.com/TonyGrey13/telegram-leads-bot) | Telegram-бот на aiogram 3: заявки, проверка телефона, уведомления администратору |
 | [sheets-automation](https://github.com/TonyGrey13/sheets-automation) | Автоматизация Excel: отчёты, очистка данных, регулярная синхронизация |

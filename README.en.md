@@ -14,6 +14,7 @@ Freelance · worldwide clients welcome
 - **Excel and Google Sheets automation** — reports, data cleanup, scheduled sync, table extraction from PDFs and scans.
 - **AI assistants / RAG** — customer-support assistants for Telegram and websites that answer questions from company documents.
 - **Python scripts and integrations** — APIs, data exchange between services, background jobs.
+- **REST API and Go backend** — orders, PostgreSQL, JWT, filters, Swagger, Docker.
 - **Presentations and data visualisation** — a side service when the numbers need to be shown clearly.
 
 ## Demo projects
@@ -27,6 +28,7 @@ Freelance · worldwide clients welcome
 | Collect leads in Telegram and notify the administrator | [telegram-leads-bot](https://github.com/RealGrinch/telegram-leads-bot) |
 | Build reports, clean data, and sync spreadsheets | [sheets-automation](https://github.com/RealGrinch/sheets-automation) |
 | Auto-reply in a VK community and collect leads | [vk-community-bot](https://github.com/RealGrinch/vk-community-bot) |
+| Go REST API backend demo: orders, PostgreSQL, JWT, filters, Swagger, Docker | [go-orders-api](https://github.com/RealGrinch/go-orders-api) |
 
 ## How I work
 
@@ -39,6 +41,7 @@ Freelance · worldwide clients welcome
 ## Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![aiogram](https://img.shields.io/badge/aiogram-2CA5E0?style=flat-square&logo=telegram&logoColor=white)
 ![vkbottle](https://img.shields.io/badge/vkbottle-0077FF?style=flat-square&logo=vk&logoColor=white)
 ![httpx](https://img.shields.io/badge/httpx-0A7EA4?style=flat-square)

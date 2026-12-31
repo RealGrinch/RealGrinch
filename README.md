@@ -20,12 +20,12 @@
 
 | Задача клиента | Демо |
 | --- | --- |
-| Отвечать клиентам по документам компании в Telegram и на сайте | [ai-support-assistant](https://github.com/TonyGrey13/ai-support-assistant) |
-| Перенести счета, прайс-листы и сканы в Excel с проверкой итогов | [pdf-invoices-to-excel](https://github.com/TonyGrey13/pdf-invoices-to-excel) |
-| Собрать каталог товаров и цены в Excel | [catalog-scraper](https://github.com/TonyGrey13/catalog-scraper) |
-| Принимать заявки в Telegram и уведомлять администратора | [telegram-leads-bot](https://github.com/TonyGrey13/telegram-leads-bot) |
-| Собирать отчёты, очищать данные и синхронизировать таблицы | [sheets-automation](https://github.com/TonyGrey13/sheets-automation) |
-| Отвечать в сообществе VK и принимать заявки | [vk-community-bot](https://github.com/TonyGrey13/vk-community-bot) |
+| Отвечать клиентам по документам компании в Telegram и на сайте | [ai-support-assistant](https://github.com/RealGrinch/ai-support-assistant) |
+| Перенести счета, прайс-листы и сканы в Excel с проверкой итогов | [pdf-invoices-to-excel](https://github.com/RealGrinch/pdf-invoices-to-excel) |
+| Собрать каталог товаров и цены в Excel | [catalog-scraper](https://github.com/RealGrinch/catalog-scraper) |
+| Принимать заявки в Telegram и уведомлять администратора | [telegram-leads-bot](https://github.com/RealGrinch/telegram-leads-bot) |
+| Собирать отчёты, очищать данные и синхронизировать таблицы | [sheets-automation](https://github.com/RealGrinch/sheets-automation) |
+| Отвечать в сообществе VK и принимать заявки | [vk-community-bot](https://github.com/RealGrinch/vk-community-bot) |
 
 ## Как я работаю
 

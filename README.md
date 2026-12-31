@@ -14,6 +14,7 @@
 - **Автоматизация Excel и Google Sheets** — отчёты, очистка данных, регулярная синхронизация, извлечение таблиц из PDF и сканов.
 - **ИИ-ассистенты для бизнеса** — ассистенты поддержки в Telegram и на сайте, которые отвечают на вопросы по документам компании (RAG).
 - **Python-скрипты и интеграции** — API, обмен данными между сервисами, фоновые задачи.
+- **REST API и бэкенд на Go** — заказы, PostgreSQL, JWT, фильтры, Swagger, Docker.
 - **Презентации и визуализация данных** — дополнительная услуга, когда цифры нужно показать ясно.
 
 ## Демо-проекты
@@ -27,6 +28,7 @@
 | Принимать заявки в Telegram и уведомлять администратора | [telegram-leads-bot](https://github.com/RealGrinch/telegram-leads-bot) |
 | Собирать отчёты, очищать данные и синхронизировать таблицы | [sheets-automation](https://github.com/RealGrinch/sheets-automation) |
 | Отвечать в сообществе VK и принимать заявки | [vk-community-bot](https://github.com/RealGrinch/vk-community-bot) |
+| Демо REST API и бэкенд на Go: заказы, PostgreSQL, JWT, фильтры, Swagger, Docker | [go-orders-api](https://github.com/RealGrinch/go-orders-api) |
 
 ## Как я работаю
 
@@ -39,6 +41,7 @@
 ## Стек
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![aiogram](https://img.shields.io/badge/aiogram-2CA5E0?style=flat-square&logo=telegram&logoColor=white)
 ![vkbottle](https://img.shields.io/badge/vkbottle-0077FF?style=flat-square&logo=vk&logoColor=white)
 ![httpx](https://img.shields.io/badge/httpx-0A7EA4?style=flat-square)

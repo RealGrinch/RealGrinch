@@ -20,12 +20,12 @@ Freelance · worldwide clients welcome
 
 | Client task | Demo |
 | --- | --- |
-| Answer customers from company documents in Telegram and on the website | [ai-support-assistant](https://github.com/TonyGrey13/ai-support-assistant) |
-| Move invoices, price lists, and scans into Excel with total checks | [pdf-invoices-to-excel](https://github.com/TonyGrey13/pdf-invoices-to-excel) |
-| Collect a product catalog and prices into Excel | [catalog-scraper](https://github.com/TonyGrey13/catalog-scraper) |
-| Collect leads in Telegram and notify the administrator | [telegram-leads-bot](https://github.com/TonyGrey13/telegram-leads-bot) |
-| Build reports, clean data, and sync spreadsheets | [sheets-automation](https://github.com/TonyGrey13/sheets-automation) |
-| Auto-reply in a VK community and collect leads | [vk-community-bot](https://github.com/TonyGrey13/vk-community-bot) |
+| Answer customers from company documents in Telegram and on the website | [ai-support-assistant](https://github.com/RealGrinch/ai-support-assistant) |
+| Move invoices, price lists, and scans into Excel with total checks | [pdf-invoices-to-excel](https://github.com/RealGrinch/pdf-invoices-to-excel) |
+| Collect a product catalog and prices into Excel | [catalog-scraper](https://github.com/RealGrinch/catalog-scraper) |
+| Collect leads in Telegram and notify the administrator | [telegram-leads-bot](https://github.com/RealGrinch/telegram-leads-bot) |
+| Build reports, clean data, and sync spreadsheets | [sheets-automation](https://github.com/RealGrinch/sheets-automation) |
+| Auto-reply in a VK community and collect leads | [vk-community-bot](https://github.com/RealGrinch/vk-community-bot) |
 
 ## How I work
 

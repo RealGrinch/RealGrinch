@@ -21,6 +21,7 @@ Freelance · worldwide clients welcome
 | Client task | Demo |
 | --- | --- |
 | Answer customers from company documents in Telegram and on the website | [ai-support-assistant](https://github.com/RealGrinch/ai-support-assistant) |
+| Company knowledge base over its own documents: cited answers, GigaChat, YandexGPT or local models | [company-knowledge-rag](https://github.com/RealGrinch/company-knowledge-rag) |
 | Move invoices, price lists, and scans into Excel with total checks | [pdf-invoices-to-excel](https://github.com/RealGrinch/pdf-invoices-to-excel) |
 | Collect a product catalog and prices into Excel | [catalog-scraper](https://github.com/RealGrinch/catalog-scraper) |
 | Collect leads in Telegram and notify the administrator | [telegram-leads-bot](https://github.com/RealGrinch/telegram-leads-bot) |

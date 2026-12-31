@@ -21,6 +21,7 @@
 | Задача клиента | Демо |
 | --- | --- |
 | Отвечать клиентам по документам компании в Telegram и на сайте | [ai-support-assistant](https://github.com/RealGrinch/ai-support-assistant) |
+| ИИ-база знаний компании по её документам: ответы со ссылками на источники, GigaChat, YandexGPT или локальные модели | [company-knowledge-rag](https://github.com/RealGrinch/company-knowledge-rag) |
 | Перенести счета, прайс-листы и сканы в Excel с проверкой итогов | [pdf-invoices-to-excel](https://github.com/RealGrinch/pdf-invoices-to-excel) |
 | Собрать каталог товаров и цены в Excel | [catalog-scraper](https://github.com/RealGrinch/catalog-scraper) |
 | Принимать заявки в Telegram и уведомлять администратора | [telegram-leads-bot](https://github.com/RealGrinch/telegram-leads-bot) |

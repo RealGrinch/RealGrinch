@@ -55,7 +55,7 @@
   - [Kwork](https://kwork.ru/user/antoxarogachev)
   - [Freelance.ru](https://freelance.ru)
   - [FreelanceJob](https://www.freelancejob.ru/users/anton_rogachev/)
-  - [FreeWorker](https://freeworker.su/users/Anton_Roga)
+  - [FreeWorker](https://freeworker.su/users/Grinch)
   - [Rubrain](https://rubrain.com)
 
 ---
@@ -115,5 +115,5 @@
 - [Kwork](https://kwork.ru/user/antoxarogachev)
 - [Freelance.ru](https://freelance.ru)
 - [FreelanceJob](https://www.freelancejob.ru/users/anton_rogachev/)
-- [FreeWorker](https://freeworker.su/users/Anton_Roga)
+- [FreeWorker](https://freeworker.su/users/Grinch)
 - [Rubrain](https://rubrain.com)
